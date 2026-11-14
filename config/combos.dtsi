@@ -10,14 +10,12 @@
         //----LEFT----//
         cmb_bspc {
             bindings = <&kp BACKSPACE>;
-            timeout-ms = <75>;
             key-positions = <1 2>;
             layers = <DEF NAV SYM NUM>;
         };
 
         cmb_del {
             bindings = <&kp DELETE>;
-            timeout-ms = <75>;
             key-positions = <2 3>;
             layers = <DEF NAV SYM NUM>;
         };
@@ -81,7 +79,8 @@
         //---BOTH---//
         combo_toggle_gaming {
             bindings = <&tog GAM>;
-            key-positions = <4 5>;
+            key-positions = <3 4 5 6>;
+            layers = <DEF>;
         };
     };
 };
