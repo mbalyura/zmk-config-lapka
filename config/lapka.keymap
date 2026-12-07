@@ -85,21 +85,21 @@
             hold-trigger-key-positions = <LEFT_KEYS LEFT_THUMBS>; // keys on the opposite (left) side
         };
 
-		// one hand alt-tab / ctrl-tab
-		tabber: tabber {
-			compatible = "zmk,behavior-tri-state";
-			label = "TABBER";
-			#binding-cells = <0>;
-			bindings = <&kt LCTRL>, <&kp TAB>, <&kt LCTRL>;
-			ignored-key-positions = <2>; // shift-tab
-            ignored-layers = <1>;
-		};
+		// one hand alt-tab / ctrl-tab / alt-grave
 		switcher: switcher {
 			compatible = "zmk,behavior-tri-state";
 			label = "SWITCHER";
 			#binding-cells = <0>;
 			bindings = <&kt LALT>, <&kp GRAVE>, <&kt LALT>;
-			ignored-key-positions = <12>; // shift-grave
+			ignored-key-positions = <2>; // shift-grave
+            ignored-layers = <1>;
+		};
+		tabber: tabber {
+			compatible = "zmk,behavior-tri-state";
+			label = "TABBER";
+			#binding-cells = <0>;
+			bindings = <&kt LCTRL>, <&kp TAB>, <&kt LCTRL>;
+			ignored-key-positions = <12>; // shift-tab
             ignored-layers = <1>;
 		};
 		swapper: swapper {
@@ -119,7 +119,7 @@
 			label = "DEF";
             bindings = <
 &kp Q          &kp W        &kp F            &kp P              &kp G             /* | */        &kp J          &kp L              &kp U            &kp Y             &kp SEMI
-&hml LGUI A    &hml LALT R  &hml LCTRL S     &hml_s LSHIFT T    &kp D             /* | */        &kp H          &hmr_s LSHIFT N      &hmr LCTRL E     &hmr LALT I       &hmr LGUI O
+&hml LGUI A    &hml LALT R  &hml LCTRL S     &hml_s LSHIFT T    &kp D             /* | */        &kp H          &hmr_s LSHIFT N    &hmr LCTRL E     &hmr LALT I       &hmr LGUI O
 &lt SWP Z      &kp X        &kp C            &kp V              &kp B             /* | */        &kp K          &kp M              &kp COMMA        &kp DOT           &kp SLASH
                             /* - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
                             &kp BSPC         &lt NAV ESC        &lt NAV SPACE     /* | */        &lt NUM TAB    &lt SYM ENTER      &mt RALT DEL
